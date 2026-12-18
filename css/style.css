@@ -1,7 +1,7 @@
 :root {
     --background: #000000;
-    --surface: #000000;
-    --surface-light: #70757a;
+    --surface: #bfbfbf;
+    --surface-light: #000000;
     --text: #f5f3fa;
     --muted: #bfbfbf;
     --accent: #8b0000;
@@ -86,7 +86,7 @@ a {
 
 .hero {
     padding: 7rem 0 6rem;
-    background: linear-gradient(135deg, #000000 0%, #8b0000 100%);
+    background: linear-gradient(135deg, #8b0000 0%, #000000 100%);
 }
 
 .hero-content {
