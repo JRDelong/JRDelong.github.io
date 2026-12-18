@@ -1,7 +1,7 @@
 :root {
     --background: #000000;
     --surface: #000000;
-    --surface-light: #8b0000;
+    --surface-light: #000000;
     --text: #f5f3fa;
     --muted: #bfbfbf;
     --accent: #8b0000;
@@ -193,6 +193,8 @@ h4 {
 
 .alternate-background {
     background: var(--surface);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
 }
 
 .skills-grid {
