@@ -1,7 +1,7 @@
 :root {
     --background: #000000;
     --surface: #000000;
-    --surface-light: #000000;
+    --surface-light: #8b0000;
     --text: #f5f3fa;
     --muted: #bfbfbf;
     --accent: #8b0000;
@@ -166,7 +166,7 @@ h4 {
 
 .button.primary {
     background: var(--accent);
-    color: #15121d;
+    color: #8b0000;
 }
 
     .button.primary:hover,
