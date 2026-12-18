@@ -246,7 +246,7 @@ h4 {
 }
 
 .text-link {
-    color: var(--accent);
+    color: #f5f3fa;
     font-weight: 700;
     text-decoration: none;
 }
