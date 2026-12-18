@@ -86,7 +86,7 @@ a {
 
 .hero {
     padding: 7rem 0 6rem;
-    background: linear-gradient(135deg, #111018 0%, #211b31 100%);
+    background: linear-gradient(135deg, #111018 0%, #000000 100%);
 }
 
 .hero-content {
@@ -169,10 +169,10 @@ h4 {
     color: #15121d;
 }
 
-.button.primary:hover,
-.button.primary:focus {
-    background: #cfb8ff;
-}
+    .button.primary:hover,
+    .button.primary:focus {
+        background: #70757a;
+    }
 
 .button.secondary:hover,
 .button.secondary:focus {
