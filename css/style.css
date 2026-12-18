@@ -1,9 +1,9 @@
 :root {
     --background: #000000;
-    --surface: #70757a;
-    --surface-light: #000000;
+    --surface: #000000;
+    --surface-light: #70757a;
     --text: #f5f3fa;
-    --muted: #70757a;
+    --muted: #bfbfbf;
     --accent: #8b0000;
     --accent-dark: #000000;
     --border: #70757a;
