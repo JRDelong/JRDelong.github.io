@@ -5,7 +5,7 @@
     --text: #f5f3fa;
     --muted: #bfbfbf;
     --accent: #8b0000;
-    --accent-dark: #000000;
+    --accent-dark: #70757a;
     --border: #70757a;
     --max-width: 1100px;
 }
@@ -166,7 +166,7 @@ h4 {
 
     .button.primary {
         background: var(--accent);
-        color: #f5f3fa;
+        color: #70757a;
     }
 
     .button.primary:hover,
