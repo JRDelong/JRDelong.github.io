@@ -166,7 +166,7 @@ h4 {
 
     .button.primary {
         background: var(--accent);
-        color: #70757a;
+        color: #000000;
     }
 
     .button.primary:hover,
