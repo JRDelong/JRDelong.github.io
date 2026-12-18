@@ -1,7 +1,7 @@
 :root {
     --background: #000000;
     --surface: #000000;
-    --surface-light: #000000;
+    --surface-light: #8b0000;
     --text: #f5f3fa;
     --muted: #bfbfbf;
     --accent: #8b0000;
@@ -230,12 +230,12 @@ h4 {
     overflow: hidden;
 }
 
-.project-card > img {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
-    background: #0c0b10;
-}
+    .project-card > img {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+        background: #8b0000;
+    }
 
 .project-content {
     padding: 1.5rem;
